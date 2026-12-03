@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-03T10:13:31+00:00",
+ "updated": "2026-12-03T10:44:34+00:00",
  "filterVersion": 1,
- "sources": [],
+ "sources": [
+  {
+   "name": "Liste de référence : 7/10 pages officielles relues",
+   "url": "",
+   "ok": false,
+   "count": 10,
+   "watched": 7
+  },
+  {
+   "name": "WBDM (Wallonie-Bruxelles Design Mode)",
+   "url": "https://www.wbdm.be/en/news/",
+   "ok": true,
+   "count": 0
+  }
+ ],
  "items": [
   {
    "title": "Prix LVMH pour les Jeunes Créateurs de Mode 2027",
@@ -23,6 +37,7 @@
    "pageHash": null,
    "pageChanged": null,
    "autoDeadline": null,
+   "watchError": "HTTP Error 404: Not Found",
    "firstSeen": "2026-12-03"
   },
   {
@@ -41,7 +56,7 @@
    "curated": true,
    "flags": [],
    "score": 30,
-   "pageHash": null,
+   "pageHash": "40b91a17e6ca98553e4afa52d9e89fd72c301c3f",
    "pageChanged": null,
    "autoDeadline": null,
    "firstSeen": "2026-12-03"
@@ -63,7 +78,7 @@
    "id": "1e33c6c33845",
    "curated": true,
    "score": 30,
-   "pageHash": null,
+   "pageHash": "1204c2193d5e435e4c11c3e867631b4960adf0f7",
    "pageChanged": null,
    "autoDeadline": null,
    "firstSeen": "2026-12-03"
@@ -83,7 +98,7 @@
    "curated": true,
    "flags": [],
    "score": 30,
-   "pageHash": null,
+   "pageHash": "dc8695f367d35b5a3b3949e323ca7b052f81f6b4",
    "pageChanged": null,
    "autoDeadline": null,
    "firstSeen": "2026-12-03"
@@ -103,7 +118,7 @@
    "curated": true,
    "flags": [],
    "score": 30,
-   "pageHash": null,
+   "pageHash": "980300e5ad27e4c6cb0d5e2742e20a263f07c377",
    "pageChanged": null,
    "autoDeadline": null,
    "firstSeen": "2026-12-03"
@@ -126,6 +141,7 @@
    "pageHash": null,
    "pageChanged": null,
    "autoDeadline": null,
+   "watchError": "HTTP Error 403: Forbidden",
    "firstSeen": "2026-12-03"
   },
   {
@@ -145,7 +161,7 @@
    "id": "a78efb53e017",
    "curated": true,
    "score": 30,
-   "pageHash": null,
+   "pageHash": "f332c003c73d62672f25bd694d942fb176073a9b",
    "pageChanged": null,
    "autoDeadline": null,
    "firstSeen": "2026-12-03"
@@ -170,6 +186,7 @@
    "pageHash": null,
    "pageChanged": null,
    "autoDeadline": null,
+   "watchError": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f",
    "firstSeen": "2026-12-03"
   },
   {
@@ -187,7 +204,7 @@
    "curated": true,
    "flags": [],
    "score": 20,
-   "pageHash": null,
+   "pageHash": "59643c8e3f894f1ebab798a96bb23286e368d8ed",
    "pageChanged": null,
    "autoDeadline": null,
    "firstSeen": "2026-12-03"
@@ -207,7 +224,7 @@
    "curated": true,
    "flags": [],
    "score": 20,
-   "pageHash": null,
+   "pageHash": "c0b5ac5d1f13c2cf4a0ff9ec6db8f8f0246c538e",
    "pageChanged": null,
    "autoDeadline": null,
    "firstSeen": "2026-12-03"

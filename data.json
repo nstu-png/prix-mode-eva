@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T10:47:20+00:00",
- "filterVersion": 1,
+ "updated": "2026-12-03T10:49:37+00:00",
+ "filterVersion": 2,
  "sources": [
   {
    "name": "Liste de référence : 8/8 pages officielles relues",
@@ -13,7 +13,7 @@
    "name": "WBDM (Wallonie-Bruxelles Design Mode)",
    "url": "https://www.wbdm.be/en/news/",
    "ok": true,
-   "count": 2
+   "count": 1
   }
  ],
  "items": [
@@ -219,22 +219,6 @@
    "pageHash": "c0b5ac5d1f13c2cf4a0ff9ec6db8f8f0246c538e",
    "pageChanged": null,
    "autoDeadline": null,
-   "firstSeen": "2026-12-03"
-  },
-  {
-   "id": "891177ff53fb",
-   "title": "Culture Moves Europe, a springboard for Isabel Wolfs",
-   "url": "https://www.wbdm.be/en/news/culture-moves-europe-a-springboard-for-isabel-wolfs/",
-   "source": "WBDM (Wallonie-Bruxelles Design Mode)",
-   "deadline": null,
-   "summary": "Culture Moves Europe, a springboard for Isabel Wolfs - WBDM Menu WBDM Homepage Search Close Culture Moves Europe, a springboard for Isabel Wolfs Copy link Cu l ture M o ves Europe a spr i ngboard for Isabel Wolfs Category: Interviews Publication date: 24.11.26 Culture Moves Europe Call 2025 How a residency at…",
-   "level": "auto",
-   "type": "exhibition",
-   "disciplines": [
-    "fashion"
-   ],
-   "flags": [],
-   "score": 4,
    "firstSeen": "2026-12-03"
   }
  ]

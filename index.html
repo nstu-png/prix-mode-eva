@@ -7,11 +7,11 @@
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --linen:#f6f5f2; --paper:#ffffff; --ink:#111111; --muted:#6f6c66; --line:#e4e1db;
-    --terra:#8c1c13; --terra-soft:#f3e3e1; --indigo:#1f2a44; --indigo-soft:#e5e8ef;
+    --linen:#ffffff; --paper:#ffffff; --ink:#0a0a0a; --muted:#6b6b6b; --line:#e5e5e5;
+    --terra:#d04246; --terra-soft:#fbe8e8; --serif:"Special Elite","Courier New",Courier,monospace; --indigo:#1f2a44; --indigo-soft:#e5e8ef;
     --olive:#4b4b4b; --olive-soft:#ececec; --warn:#8a5a00; --warn-soft:#f8ecd2;
     --radius:4px;
   }
@@ -23,8 +23,10 @@
   .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
   header{padding:34px 0 18px}
   .top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
-  h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:44px;line-height:1.05;margin:0;letter-spacing:-.01em}
-  h1 em{font-style:italic;font-weight:500;color:var(--terra)}
+  h1{margin:0;font-weight:400}
+  .stamp{display:block;width:340px;max-width:72vw;height:auto;margin:0 0 14px -4px}
+  h1 .h1t{display:block;font-family:var(--serif);font-size:30px;line-height:1.1;letter-spacing:.01em}
+  h1 em{font-style:normal;color:var(--terra)}
   .sub{color:var(--muted);margin:8px 0 0;max-width:620px}
   .lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--paper)}
   .lang button{border:0;background:none;padding:7px 14px;font:inherit;font-weight:600;color:var(--muted);cursor:pointer}
@@ -51,15 +53,15 @@
   .list{display:grid;gap:12px;margin-top:10px}
   .card{display:grid;grid-template-columns:96px 1fr;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
   .card.dim{opacity:.62}
-  .when{background:#f1efeb;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:14px 6px;text-align:center;border-right:1px solid var(--line)}
-  .when .d{font-family:"Cormorant Garamond",Georgia,serif;font-size:34px;font-weight:600;line-height:1}
+  .when{background:#f5f5f5;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:14px 6px;text-align:center;border-right:1px solid var(--line)}
+  .when .d{font-family:var(--serif);font-size:34px;font-weight:400;line-height:1}
   .when .m{font-size:12.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
   .when .left{margin-top:8px;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:#fff;color:var(--muted)}
   .when.soon{background:var(--terra-soft)} .when.soon .left{color:var(--terra)}
   .when.none .d{font-size:20px;color:var(--muted)}
   .body{padding:14px 16px 14px}
   .badges{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px}
-  .b{font-size:11.5px;font-weight:600;padding:2px 8px;border-radius:999px;background:#f0ebe2;color:var(--muted)}
+  .b{font-size:11.5px;font-weight:600;padding:2px 8px;border-radius:999px;background:#f0f0f0;color:var(--muted)}
   .b.prize{background:var(--terra-soft);color:var(--terra)}
   .b.exhibition{background:var(--indigo-soft);color:var(--indigo)}
   .b.residency{background:#eee;color:#666}
@@ -71,10 +73,10 @@
   .b.lv-visibility{background:#fff;border:1px solid var(--line);color:var(--muted)}
   .b.lv-auto{background:#fff;border:1px dashed var(--muted);color:var(--muted)}
   .b.upd{background:var(--terra);color:#fff}
-  .sect{margin:26px 2px 4px;font-family:"Cormorant Garamond",Georgia,serif;font-size:24px;font-weight:600}
+  .sect{margin:30px 2px 6px;font-family:var(--serif);font-size:24px;font-weight:400;color:var(--terra)}
   .sect small{display:block;font-family:Inter,sans-serif;font-size:13px;font-weight:400;color:var(--muted)}
   .autodl{margin-top:8px;font-size:13px;color:var(--terra);font-weight:500}
-  h3{font-family:"Cormorant Garamond",Georgia,serif;font-size:22px;font-weight:600;line-height:1.2;margin:2px 0 4px}
+  h3{font-family:var(--serif);font-size:21px;font-weight:400;line-height:1.25;margin:2px 0 4px}
   h3 a{color:inherit;text-decoration:none} h3 a:hover{text-decoration:underline}
   .src{font-size:12.5px;color:var(--muted)}
   .txt{margin:8px 0 0;font-size:14px}
@@ -88,7 +90,7 @@
   textarea{width:100%;min-height:64px;margin-top:10px;resize:vertical;font-size:14px}
   .empty{padding:40px 20px;text-align:center;color:var(--muted);background:var(--paper);border:1px dashed var(--line);border-radius:var(--radius)}
 
-  .track h2,.about h2{font-family:"Cormorant Garamond",Georgia,serif;font-size:26px;margin:22px 0 8px}
+  .track h2,.about h2{font-family:var(--serif);font-weight:400;font-size:24px;margin:22px 0 8px}
   .group h4{margin:18px 0 8px;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
   .mini{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-bottom:8px}
   .mini .t{font-weight:500}.mini .s{font-size:12.5px;color:var(--muted)}
@@ -101,7 +103,7 @@
   .dot{width:9px;height:9px;border-radius:50%;background:var(--olive);flex:none}.dot.ko{background:var(--terra)}
   footer{color:var(--muted);font-size:12.5px;padding:24px 0 40px;border-top:1px solid var(--line)}
   @media (max-width:640px){
-    h1{font-size:32px}
+    h1 .h1t{font-size:24px}
     .card{grid-template-columns:72px 1fr}
     .when .d{font-size:26px}
     form.add{grid-template-columns:1fr}
@@ -114,7 +116,7 @@
   <header>
     <div class="top">
       <div>
-        <h1 data-i18n-html="title"></h1>
+        <h1><img class="stamp" src="stamp.png" alt="Eva Percy"><span class="h1t" data-i18n-html="title"></span></h1>
         <p class="sub" data-i18n="subtitle"></p>
       </div>
       <div class="lang" role="group" aria-label="Langue / Language">
@@ -210,8 +212,8 @@
 /* ------------------------------------------------------------ textes */
 const T = {
   fr:{
-    title:"Prix &amp; <em>concours</em>",
-    subtitle:"Eva Percy · Les prix et concours de mode qui valent une candidature, mis à jour chaque jour.",
+    title:"Prix &amp; concours de mode",
+    subtitle:"Ceux qui valent une candidature, mis à jour chaque jour.",
     tabCalls:"Prix", tabTrack:"Mon suivi", tabAbout:"À propos",
     search:"Rechercher (mot, pays, organisateur…)",
     sortDeadline:"Trier par date limite", sortScore:"Trier par pertinence", sortNew:"Les plus récents d'abord",
@@ -253,8 +255,8 @@ const T = {
     noData:"Les données ne sont pas encore disponibles. Revenez après la première mise à jour."
   },
   en:{
-    title:"Prizes &amp; <em>competitions</em>",
-    subtitle:"Eva Percy · The fashion prizes and competitions worth applying for, updated daily.",
+    title:"Fashion prizes &amp; competitions",
+    subtitle:"The ones worth applying for, updated daily.",
     tabCalls:"Prizes", tabTrack:"My tracking", tabAbout:"About",
     search:"Search (word, country, organiser…)",
     sortDeadline:"Sort by deadline", sortScore:"Sort by relevance", sortNew:"Newest first",

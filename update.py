@@ -169,7 +169,7 @@ R_INTL = RX(r"international|worldwide|world-wide|all nationalities|toutes nation
 
 def classify(title, text):
     blob = f"{title}\n{text}"
-    if R_EXCLUDE.search(title):
+    if R_EXCLUDE.search(title) and not R_FASHION.search(title):
         return None
     if not R_FASHION.search(blob):
         return None
@@ -237,14 +237,19 @@ def src_wbdm():
         if not re.search(r"open calls?|appels?|calls for proposals|deadline|prize|award|competition|concours|festival", f"{inner} {around}", re.I):
             continue
         seen.add(url)
-        links.append((url, inner))
+        # « Deadline 15.01.2027!Open calls - 27.11.26 Titre » -> « Titre »
+        title = re.sub(r"^\s*deadline[^!]*!\s*", "", inner, flags=re.I)
+        title = re.sub(r"^\s*[A-Za-z ]+ - \d{2}\.\d{2}\.\d{2}\s*", "", title).strip() or inner
+        dl_text = inner if re.search(r"deadline", inner, re.I) else ""
+        links.append((url, title, dl_text))
     out = []
-    for url, title in links[:15]:
+    for url, title, dl_text in links[:15]:
         try:
             body = strip_tags(fetch(url))
         except Exception:
             body = ""
-        it = build_item("WBDM (Wallonie-Bruxelles Design Mode)", title, url, body[:4000])
+        it = build_item("WBDM (Wallonie-Bruxelles Design Mode)", title, url,
+                        f"{dl_text}\n{body[:4000]}")
         if it and it["type"] != "residency":
             out.append(it)
     return out
@@ -343,7 +348,10 @@ def dedupe(items):
                          or not it.get("deadline") or not k.get("deadline"))
             subset = (tk <= ok or ok <= tk) and it.get("deadline") \
                 and it.get("deadline") == k.get("deadline")
-            if subset or ((jac >= 0.6 or (jac >= 0.4 and it.get("deadline"))) and same_date):
+            # même date limite et un mot distinctif commun (ex. « hyères ») : même appel
+            shared_long = it.get("deadline") and it.get("deadline") == k.get("deadline") \
+                and any(len(w) >= 6 and not w.isdigit() for w in tk & ok)
+            if subset or shared_long or ((jac >= 0.6 or (jac >= 0.4 and it.get("deadline"))) and same_date):
                 dup = True
                 break
         if not dup:

@@ -25,7 +25,8 @@
       "brand"
     ],
     "note_fr": "Le grand prix international des jeunes créateurs : 400 000 EUR et un an de mentorat, plus le Prix Karl Lagerfeld et le Prix Savoir-Faire (200 000 EUR chacun). Réservé aux créateurs de 18 à 40 ans ayant déjà conçu au moins deux collections de prêt-à-porter : pensé pour des marques lancées. Pour une étudiante, voir plutôt le Prix LVMH des Jeunes Diplômés.",
-    "note_en": "The major international prize for young designers: EUR 400,000 and a year of mentoring, plus the Karl Lagerfeld Prize and the Savoir-Faire Prize (EUR 200,000 each). For designers aged 18 to 40 who have already created at least two ready-to-wear collections: meant for launched labels. For a student, see the LVMH Young Fashion Graduates prize instead."
+    "note_en": "The major international prize for young designers: EUR 400,000 and a year of mentoring, plus the Karl Lagerfeld Prize and the Savoir-Faire Prize (EUR 200,000 each). For designers aged 18 to 40 who have already created at least two ready-to-wear collections: meant for launched labels. For a student, see the LVMH Young Fashion Graduates prize instead.",
+    "watchUrl": "https://www.lvmhprize.com/fr/reglements"
   },
   {
     "title": "Prix LVMH des Jeunes Diplômés de Mode 2027",
@@ -59,7 +60,7 @@
     "deadline": null,
     "type": "prize",
     "level": "reference",
-    "watch": true,
+    "watch": false,
     "note_fr": "Revenu en 2026 après six ans de pause : grand prix de 150 000 EUR, un an de mentorat et collection lancée chez H&M. Édition 2026 : candidatures du 29 janvier au 31 août 2026, réservées aux diplômés Bachelor et Master de l'année issus des écoles participantes (plus de 60). Édition 2027 pas encore annoncée. À vérifier : La Cambre dans la liste des écoles.",
     "note_en": "Back in 2026 after a six-year break: EUR 150,000 grand prize, a year of mentoring and a collection launched at H&M. 2026 edition: applications 29 January to 31 August 2026, for Bachelor's and Master's graduates of the year from participating schools (over 60). 2027 edition not announced yet. To check: whether La Cambre is on the list of schools."
   },
@@ -71,7 +72,7 @@
     "deadline": null,
     "type": "prize",
     "level": "solid",
-    "watch": true,
+    "watch": false,
     "flags": [
       "age"
     ],

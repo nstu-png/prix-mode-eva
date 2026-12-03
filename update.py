@@ -36,7 +36,7 @@ UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
 
 # Changer ce numéro quand les règles de tri changent : les appels gardés des
 # jours précédents sont alors oubliés et recalculés avec les nouvelles règles.
-FILTER_VERSION = 1
+FILTER_VERSION = 2
 
 # Appels sans date limite lisible : gardés au maximum ce nombre de jours
 KEEP_UNDATED_DAYS = 60
@@ -232,9 +232,10 @@ def src_wbdm():
         url = url.rstrip("/") + "/"
         if url in seen or not inner:
             continue
-        # le bloc autour du lien contient la catégorie (« Open calls »)
-        around = strip_tags(page[max(0, m.start() - 600): m.end() + 200])
-        if not re.search(r"open calls?|appels?|calls for proposals|deadline|prize|award|competition|concours|festival", f"{inner} {around}", re.I):
+        # chaque lien porte sa catégorie (« Open calls - 27.11.26 ») :
+        # on ne garde que les appels, jamais les interviews ni les articles
+        if not re.search(r"open calls?|appels? à|calls for proposals|deadline", inner, re.I) \
+                or re.search(r"interviews?\s*-|articles?\s*-|fashion shows?\s*-", inner, re.I):
             continue
         seen.add(url)
         # « Deadline 15.01.2027!Open calls - 27.11.26 Titre » -> « Titre »

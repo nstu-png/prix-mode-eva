@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T10:49:37+00:00",
+ "updated": "2026-12-04T06:21:59+00:00",
  "filterVersion": 2,
  "sources": [
   {
@@ -13,7 +13,7 @@
    "name": "WBDM (Wallonie-Bruxelles Design Mode)",
    "url": "https://www.wbdm.be/en/news/",
    "ok": true,
-   "count": 1
+   "count": 0
   }
  ],
  "items": [

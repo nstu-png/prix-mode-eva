@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:04:28+00:00",
+ "updated": "2026-12-11T06:58:12+00:00",
  "filterVersion": 2,
  "sources": [
   {
@@ -13,7 +13,7 @@
    "name": "WBDM (Wallonie-Bruxelles Design Mode)",
    "url": "https://www.wbdm.be/en/news/",
    "ok": true,
-   "count": 0
+   "count": 2
   }
  ],
  "items": [
@@ -41,6 +41,22 @@
    "firstSeen": "2026-12-03"
   },
   {
+   "id": "a5317cf0f47d",
+   "title": "Munich Fashion Award",
+   "url": "https://www.wbdm.be/en/news/munich-fashion-award/",
+   "source": "WBDM (Wallonie-Bruxelles Design Mode)",
+   "deadline": "2027-01-11",
+   "summary": "Deadline 11.01.2027! Open calls - 01.12.26 Munich Fashion Award Munich Fashion Award - WBDM Menu WBDM Homepage Search Close Munich Fashion Award Copy link A European sprin g board for respon s ible fas h ion brands Category: Open calls Publication date: 01.12.26 The Munich Fashion Award 2027 is now accepting…",
+   "level": "auto",
+   "type": "prize",
+   "disciplines": [
+    "fashion"
+   ],
+   "flags": [],
+   "score": 7,
+   "firstSeen": "2026-12-11"
+  },
+  {
    "title": "Festival de Hyères 2027 (42e édition) : concours mode",
    "url": "https://concoursvillanoailles.wiin.io/fr/programs",
    "watchUrl": "https://villanoailles.com/",
@@ -56,8 +72,8 @@
    "curated": true,
    "flags": [],
    "score": 30,
-   "pageHash": "40b91a17e6ca98553e4afa52d9e89fd72c301c3f",
-   "pageChanged": null,
+   "pageHash": "5ab8c449289a9ff5e167c5ac1d25448a73d32678",
+   "pageChanged": "2026-12-11",
    "autoDeadline": null,
    "firstSeen": "2026-12-03"
   },

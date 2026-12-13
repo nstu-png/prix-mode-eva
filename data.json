@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-12T06:45:53+00:00",
+ "updated": "2026-12-13T07:20:26+00:00",
  "filterVersion": 2,
  "sources": [
   {
-   "name": "Liste de référence : 8/8 pages officielles relues",
+   "name": "Liste de référence : 6/8 pages officielles relues",
    "url": "",
-   "ok": true,
+   "ok": false,
    "count": 8,
-   "watched": 8
+   "watched": 6
   },
   {
    "name": "WBDM (Wallonie-Bruxelles Design Mode)",
    "url": "https://www.wbdm.be/en/news/",
    "ok": true,
-   "count": 0
+   "count": 2
   }
  ],
  "items": [
@@ -46,14 +46,14 @@
    "url": "https://www.wbdm.be/en/news/munich-fashion-award/",
    "source": "WBDM (Wallonie-Bruxelles Design Mode)",
    "deadline": "2027-01-11",
-   "summary": "Deadline 11.01.2027! Open calls - 01.12.26 Munich Fashion Award Munich Fashion Award - WBDM Menu WBDM Homepage Search Close Munich Fashion Award Copy link A European sprin g board for respon s ible fas h ion brands Category: Open calls Publication date: 01.12.26 The Munich Fashion Award 2027 is now accepting…",
+   "summary": "Deadline 11.01.2027! Open calls - 01.12.26 Munich Fashion Award �\b\u0000\u0000\u0000\u0000\u0000\u0000\u0003�ْ��r ����Rs�I�\"�}��]\u0012�}ߩ#K�\u0012XH\u0010\u0000�\u0010$Ϝ1���}���xe6�?ї\\\u000f�d23�K��OI6�;�\u0004�\b\u000f\u000f\u000f\u000f�\"\u0010��ߖ{��_!�pc��_�\u0017�ɡ��E(�Ap\u0011 ���� �H#l�1~}@���r�>�A(����c���� \u0002?�A�ȁ�?\be�{��7\u0004�d��Wp�\u0001\u0010�)�\u0001 }�B=+>\u0010��f\u0018zY���ݯ\u000f�줐-�\u001bO\u000e-�F\u000f��:!r�f��+� ��nrE\u0010��A�>�,\u0014{�…",
    "level": "auto",
    "type": "prize",
    "disciplines": [
     "fashion"
    ],
    "flags": [],
-   "score": 7,
+   "score": 6,
    "firstSeen": "2026-12-11"
   },
   {
@@ -75,6 +75,7 @@
    "pageHash": "5ab8c449289a9ff5e167c5ac1d25448a73d32678",
    "pageChanged": "2026-12-11",
    "autoDeadline": null,
+   "watchError": "<urlopen error timed out>",
    "firstSeen": "2026-12-03"
   },
   {
@@ -215,6 +216,7 @@
    "pageHash": "59643c8e3f894f1ebab798a96bb23286e368d8ed",
    "pageChanged": null,
    "autoDeadline": null,
+   "watchError": "<urlopen error timed out>",
    "firstSeen": "2026-12-03"
   },
   {

@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-23T06:03:21+00:00",
+ "updated": "2026-12-24T06:05:23+00:00",
  "filterVersion": 2,
  "sources": [
   {
-   "name": "Liste de référence : 5/8 pages officielles relues",
+   "name": "Liste de référence : 8/8 pages officielles relues",
    "url": "",
-   "ok": false,
+   "ok": true,
    "count": 8,
-   "watched": 5
+   "watched": 8
   },
   {
    "name": "WBDM (Wallonie-Bruxelles Design Mode)",
@@ -72,10 +72,9 @@
    "curated": true,
    "flags": [],
    "score": 30,
-   "pageHash": "ebf40dc10d2a7aebd4779dbd5725e0cd99d7d0fd",
-   "pageChanged": "2026-12-19",
+   "pageHash": "6feb70c4c4f5aaa61f1a22df736e0f1ec1843f72",
+   "pageChanged": "2026-12-24",
    "autoDeadline": null,
-   "watchError": "<urlopen error timed out>",
    "firstSeen": "2026-12-03"
   },
   {
@@ -138,7 +137,6 @@
    "pageHash": "6bca84adeb5d11b94f88a5032e96c5cc0b10f933",
    "pageChanged": "2026-12-05",
    "autoDeadline": null,
-   "watchError": "<urlopen error timed out>",
    "firstSeen": "2026-12-03"
   },
   {
@@ -217,7 +215,6 @@
    "pageHash": "59643c8e3f894f1ebab798a96bb23286e368d8ed",
    "pageChanged": null,
    "autoDeadline": null,
-   "watchError": "<urlopen error timed out>",
    "firstSeen": "2026-12-03"
   },
   {
